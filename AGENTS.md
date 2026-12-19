@@ -1,5 +1,7 @@
 # AGENTS.md — 开发规范
 
+> **Agents: if `AGENTS.local.md` exists in the repository root, read it first and follow it.** It is gitignored and holds machine-specific instructions (GitHub accounts, signing, etc.). Its contents must never be committed or copied into PRs. / 若仓库根目录存在 `AGENTS.local.md`，请优先阅读并遵循；该文件已被 gitignore，包含本机专属指令，禁止提交或写入 PR。
+
 > 本文件只保留开发规范与代码约定。架构说明见 [docs/architecture.md](docs/architecture.md)，文件索引与函数定义见 [docs/reference.md](docs/reference.md)，编译构建见 [docs/build.md](docs/build.md)。
 
 ## 1. 铁律
